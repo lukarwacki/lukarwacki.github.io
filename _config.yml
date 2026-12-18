@@ -3,6 +3,7 @@ description: science of learning systems
 url: "https://lukarwacki.com"
 baseurl: ""
 markdown: kramdown
+strict_front_matter: true
 collections:
   news:
     output: false
