@@ -20,6 +20,7 @@ strong{color:var(--fg);font-weight:600}
 .news-item,.project-item{margin:0 0 14px}
 .news-item:last-child,.project-item:last-child{margin-bottom:0}
 .pub-title{color:var(--fg)}
+.pub-site-author{text-decoration:underline;text-underline-offset:3px}
 .item-content p{margin:0 0 10px}
 .item-content p:last-child{margin-bottom:0}
 footer{padding:32px 0 45px;text-align:center;color:var(--dim);font-size:11px}
